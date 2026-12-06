@@ -1,0 +1,307 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="რეგისტრაცია | ლალი ანთიძის საკვირაო სკოლა">
+  <section class="registration-section">
+    <div class="registration-card">
+      <h1>ონლაინ რეგისტრაცია</h1>
+      <p class="subtitle">
+        შეავსეთ ქვემოთ მოცემული ფორმა და ჩვენი გუნდი მალე დაგიკავშირდებათ დეტალების დასაზუსტებლად.
+      </p>
+
+      <form id="registrationForm" class="reg-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="parentName">მშობლის სახელი და გვარი *</label>
+            <input
+              type="text"
+              id="parentName"
+              name="parentName"
+              placeholder="მაგ: ნინო ბერიძე"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="parentPhone">მშობლის ტელეფონის ნომერი *</label>
+            <input
+              type="tel"
+              id="parentPhone"
+              name="parentPhone"
+              placeholder="მაგ: +995 599 12 34 56"
+              required
+            />
+          </div>
+
+          <div class="form-group full-width">
+            <label for="parentEmail">მშობლის იმეილი *</label>
+            <input
+              type="email"
+              id="parentEmail"
+              name="parentEmail"
+              placeholder="example@gmail.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="studentName">მოსწავლის სახელი და გვარი *</label>
+            <input
+              type="text"
+              id="studentName"
+              name="studentName"
+              placeholder="მაგ: გიორგი ბერიძე"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="studentAge">მოსწავლის ასაკი *</label>
+            <input
+              type="number"
+              id="studentAge"
+              name="studentAge"
+              min="4"
+              max="18"
+              placeholder="მაგ: 10"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="studentClass">მოსწავლის კლასი *</label>
+            <select id="studentClass" name="studentClass" required>
+              <option value="" disabled selected>აირჩიეთ კლასი...</option>
+              <option value="სკოლამდელი">სკოლამდელი (ბაღი)</option>
+              <option value="I კლასი">I კლასი</option>
+              <option value="II კლასი">II კლასი</option>
+              <option value="III კლასი">III კლასი</option>
+              <option value="IV კლასი">IV კლასი</option>
+              <option value="V კლასი">V კლასი</option>
+              <option value="VI კლასი">VI კლასი</option>
+              <option value="VII კლასი">VII კლასი</option>
+              <option value="VIII კლასი">VIII კლასი</option>
+              <option value="IX კლასი">IX კლასი</option>
+              <option value="X კლასი">X კლასი</option>
+              <option value="XI კლასი">XI კლასი</option>
+              <option value="XII კლასი">XII კლასი</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="program">სასურველი პროგრამა *</label>
+            <select id="program" name="program" required>
+              <option value="" disabled selected>აირჩიეთ ჩამონათვალიდან...</option>
+              <option value="საკვირაო სკოლა">საკვირაო სკოლა</option>
+              <option value="მკითხველთა კლუბი">მკითხველთა კლუბი</option>
+              <option value="სასკოლო საგნებში მომზადება">სასკოლო საგნებში მომზადება</option>
+              <option value="ლოგიკის კლუბი">ლოგიკის კლუბი</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" id="submitBtn" class="submit-btn">
+          რეგისტრაციის გაგზავნა
+        </button>
+
+        <p id="errorMessage" class="error-message" hidden>
+          დაფიქსირდა ხარვეზი გაგზავნისას. გთხოვთ სცადოთ თავიდან ან დაგვიკავშირდეთ ნომერზე: +995 599 23 06 09
+        </p>
+      </form>
+
+      <div id="successBox" class="success-box" hidden>
+        <div class="success-icon">✓</div>
+        <h2>რეგისტრაცია წარმატებით დასრულდა!</h2>
+        <p>მადლობა დაინტერესებისთვის. ჩვენი წარმომადგენელი მალე დაგიკავშირდებათ მითითებულ ნომერზე.</p>
+        <a href={`${baseUrl}/`} class="home-btn">მთავარ გვერდზე დაბრუნება</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .registration-section {
+    max-width: 800px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+
+  .registration-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #f5a623;
+  }
+
+  h1 {
+    margin: 0 0 0.5rem 0;
+    color: #222;
+    font-size: 1.9rem;
+    text-align: center;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #555;
+    margin: 0 0 2rem 0;
+    font-size: 1rem;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-group.full-width {
+    grid-column: 1 / -1;
+  }
+
+  label {
+    font-weight: 600;
+    margin-bottom: 0.45rem;
+    color: #333;
+    font-size: 0.95rem;
+  }
+
+  input,
+  select {
+    padding: 0.75rem 0.9rem;
+    border: 1.5px solid #dcdcdc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: #fafafa;
+    transition: border-color 0.2s, background 0.2s;
+  }
+
+  input:focus,
+  select:focus {
+    outline: none;
+    border-color: #f5a623;
+    background: #ffffff;
+  }
+
+  .submit-btn {
+    width: 100%;
+    margin-top: 1.75rem;
+    padding: 0.95rem;
+    background: #f5a623;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.25s;
+  }
+
+  .submit-btn:hover {
+    background: #e09216;
+  }
+
+  .submit-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+
+  .error-message {
+    margin-top: 1rem;
+    color: #c0392b;
+    background: #fdecea;
+    padding: 0.85rem;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.95rem;
+  }
+
+  .success-box {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .success-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1rem;
+    background: #27ae60;
+    color: white;
+    font-size: 2rem;
+    line-height: 60px;
+    border-radius: 50%;
+  }
+
+  .home-btn {
+    display: inline-block;
+    margin-top: 1.25rem;
+    padding: 0.75rem 1.5rem;
+    background: #f5a623;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  @media (max-width: 650px) {
+    .registration-card {
+      padding: 1.5rem;
+    }
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script is:inline>
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxEVjKXvX4-BBJ63t5biZmGnUGgaOIpPOCwCocXgpkvZn4b2a1WvKA89lerh2dUPaHM/exec';
+
+  const form = document.getElementById('registrationForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const errorMessage = document.getElementById('errorMessage');
+  const successBox = document.getElementById('successBox');
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    errorMessage.hidden = true;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'იგზავნება...';
+
+    const formData = new URLSearchParams(new FormData(form));
+    const selectedProgram = formData.get('program') || '';
+
+    try {
+      const response = await fetch(SCRIPT_URL, {
+        method: 'POST',
+        body: formData,
+      });
+
+      const data = await response.json();
+
+      if (data.result === 'success') {
+        // Trigger Meta Pixel Lead conversion event when Pixel is installed
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'Lead', {
+            content_name: selectedProgram,
+          });
+        }
+
+        form.hidden = true;
+        successBox.hidden = false;
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch (err) {
+      errorMessage.hidden = false;
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'რეგისტრაციის გაგზავნა';
+    }
+  });
+</script>
