@@ -1,30 +1,194 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<BaseLayout title="საკვირაო სკოლა">
-  <main class="content-wrapper">
-    <h1>საკვირაო სკოლა</h1>
+<BaseLayout title="საკვირაო სკოლა | ლალი ანთიძის საკვირაო სკოლა">
+  <section class="page-section">
+    <div class="content-card">
+      <span class="badge">პროგრამები</span>
+      <h1>საკვირაო სკოლა</h1>
 
-    პროგრამის შესახებ <p>
-საკვირაო სკოლის პროგრამა შედგენილია ისეთი სასწავლო ბლოკებისაგან, რომლებიც არ არის სასკოლო პროგრამის დუბლირება, მაგრამ მოსწავლეს ეხმარება სასკოლო დისციპლინების ათვისებაში. „ლალი ანთიძის საკვირაო სკოლა“ გთავაზობთ არაფორმალური განათლების ერთგვარ მოდელს, რომლის განხორციელებაც დაეხმარება მოსწავლეს თავის მიერ დასახული მიზნების მიღწევაში. ის ორიენტირებულია როგორც ინტელექტუალური და შემეცნებითი უნარების, ისე პიროვნული და ფსიქოლოგიური შესაძლებლობების განვითარებაზე, ეხმარება სოციალიზაციაში.<p>
+      <div class="about-box">
+        <h2>პროგრამის შესახებ</h2>
+        <p>
+          საკვირაო სკოლის პროგრამა შედგენილია ისეთი სასწავლო ბლოკებისაგან, რომლებიც არ არის
+          სასკოლო პროგრამის დუბლირება, მაგრამ მოსწავლეს ეხმარება სასკოლო დისციპლინების ათვისებაში.
+          „ლალი ანთიძის საკვირაო სკოლა“ გთავაზობთ არაფორმალური განათლების ერთგვარ მოდელს, რომლის
+          განხორციელებაც დაეხმარება მოსწავლეს თავის მიერ დასახული მიზნების მიღწევაში. ის
+          ორიენტირებულია როგორც ინტელექტუალური და შემეცნებითი უნარების, ისე პიროვნული და
+          ფსიქოლოგიური შესაძლებლობების განვითარებაზე, ეხმარება სოციალიზაციაში.
+        </p>
+      </div>
 
-სწავლების მეთოდი: ინტეგრირებული გაკვეთილები — სწავლა კეთებით<p>
-საკვირაო სკოლის პროგრამა შედგება შემდეგი ბლოკებისგან:<p>
-	მათემატიკური ლოგიკა<p>
-	ზოგადი უნარების განმავითარებელი ტესტები<p>
-	როლური თამაშები<p>
-	შემოქმედებითი და ანალიტიკური წერა<p>
-	თანამედროვე ბუნებისმეტყველების კონცეფციები (ასაკობრივად)<p>
-	მითოლოგია<p>
-	ტექსტთან მუშაობა<p>
-	ინტელექტუალური თამაშები<p>
-	სხვადასხვა უნარების განვითარებაზე ორიენტირებული სამაგიდო თამაშები<p>
-	გამოყენებითი ხელოვნება<p>
-	მოტორიკის განმავითარებელი აქტივობები<p>
-	AI ტექნოლოგიების გამოყენება<p>
-	კვლევითი პროექტები<p>
+      <div class="method-banner">
+        <strong>სწავლების მეთოდი:</strong> ინტეგრირებული გაკვეთილები — სწავლა კეთებით
+      </div>
 
-  </main>
+      <h2 class="blocks-heading">საკვირაო სკოლის პროგრამა შედგება შემდეგი ბლოკებისგან:</h2>
+
+      <ul class="blocks-grid">
+        <li>მათემატიკური ლოგიკა</li>
+        <li>ზოგადი უნარების განმავითარებელი ტესტები</li>
+        <li>როლური თამაშები</li>
+        <li>შემოქმედებითი და ანალიტიკური წერა</li>
+        <li>თანამედროვე ბუნებისმეტყველების კონცეფციები (ასაკობრივად)</li>
+        <li>მითოლოგია</li>
+        <li>ტექსტთან მუშაობა</li>
+        <li>ინტელექტუალური თამაშები</li>
+        <li>სხვადასხვა უნარების განვითარებაზე ორიენტირებული სამაგიდო თამაშები</li>
+        <li>გამოყენებითი ხელოვნება</li>
+        <li>მოტორიკის განმავითარებელი აქტივობები</li>
+        <li>AI ტექნოლოგიების გამოყენება</li>
+        <li>კვლევითი პროექტები</li>
+      </ul>
+
+      <div class="cta-box">
+        <a href={`${baseUrl}/registration`} class="register-btn">
+          ონლაინ რეგისტრაცია
+        </a>
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 
+<style>
+  .page-section {
+    max-width: 880px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+
+  .content-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #f5a623;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #fff4e0;
+    color: #c97a00;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+  }
+
+  h1 {
+    margin: 0 0 1.5rem 0;
+    color: #222;
+    font-size: 2rem;
+  }
+
+  .about-box {
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-box h2 {
+    margin: 0 0 0.75rem 0;
+    color: #222;
+    font-size: 1.25rem;
+  }
+
+  .about-box p {
+    margin: 0;
+    color: #333;
+    line-height: 1.75;
+    font-size: 1.03rem;
+  }
+
+  .method-banner {
+    background: #fff4e0;
+    color: #7a4900;
+    font-size: 1.06rem;
+    padding: 1rem 1.35rem;
+    border-radius: 8px;
+    border-left: 4px solid #f5a623;
+    margin-bottom: 1.75rem;
+    line-height: 1.55;
+  }
+
+  .blocks-heading {
+    margin: 0 0 1.1rem 0;
+    color: #222;
+    font-size: 1.25rem;
+  }
+
+  .blocks-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.85rem;
+  }
+
+  .blocks-grid li {
+    background: #fffaf2;
+    border: 1px solid #f7e2be;
+    border-left: 4px solid #f5a623;
+    border-radius: 8px;
+    padding: 0.95rem 1.15rem;
+    color: #222;
+    font-weight: 600;
+    font-size: 0.98rem;
+    line-height: 1.45;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .blocks-grid li::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f5a623;
+    flex-shrink: 0;
+  }
+
+  .cta-box {
+    margin-top: 2.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+  }
+
+  .register-btn {
+    display: inline-block;
+    background: #f5a623;
+    color: #ffffff;
+    padding: 0.85rem 2.1rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    transition: background 0.25s;
+  }
+
+  .register-btn:hover {
+    background: #e09216;
+  }
+
+  @media (max-width: 650px) {
+    .content-card {
+      padding: 1.5rem;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+    }
+
+    .blocks-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
