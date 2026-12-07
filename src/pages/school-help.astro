@@ -1,18 +1,181 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<BaseLayout title="სკოლის საგნებში მომზადება">
-  <main class="content-wrapper">
-    განკუთვნილია I-VI კლასის მოსწავლეებისათვის <p>
-•	✅ მოსწავლეს ვეხმარებით ყველა საგნის საშინაო დავალებების შესრულებაში<p>
-•	✅ თითოეულ მოსწავლესთან ვმუშაობთ ინდივიდუალურად<p>
-•	✅ გარდა საშინაო დავალებებისა, მოსწავლე ასრულებს ზოგად განმავითარებელ სავარჯიშოებს<p>
-•	✅ ჩვენთან მუშაობის შედეგად, ბავშვს შეუძლია ინფორმაციის დამუშავება, კლასიფიცირება, ანალიზი და უვითარდება კრიტიკული აზროვნება
-ჩვენი მიზანია: მოსწავლემ თავად შეძლოს დამოუკიდებლად მუშაობა და ჩვენს ფუნქციას შესრულებულად მხოლოდ მაშინ ვთვლით, თუ მომავალ სასწავლო წელს იგი რეპეტიტორის გარეშე იმუშავებს.<p>
+<BaseLayout title="სკოლის საგნებში მომზადება | ლალი ანთიძის საკვირაო სკოლა">
+  <section class="page-section">
+    <div class="content-card">
+      <span class="badge">პროგრამები</span>
+      <h1>სკოლის საგნებში მომზადება</h1>
 
-  </main>
+      <div class="audience-banner">
+        განკუთვნილია I-VI კლასის მოსწავლეებისათვის
+      </div>
+
+      <ul class="features-list">
+        <li>
+          <span class="icon">✅</span>
+          <span>მოსწავლეს ვეხმარებით ყველა საგნის საშინაო დავალებების შესრულებაში</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>თითოეულ მოსწავლესთან ვმუშაობთ ინდივიდუალურად</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>გარდა საშინაო დავალებებისა, მოსწავლე ასრულებს ზოგად განმავითარებელ სავარჯიშოებს</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>
+            ჩვენთან მუშაობის შედეგად, ბავშვს შეუძლია ინფორმაციის დამუშავება, კლასიფიცირება,
+            ანალიზი და უვითარდება კრიტიკული აზროვნება
+          </span>
+        </li>
+      </ul>
+
+      <div class="goal-box">
+        <h2>ჩვენი მიზანია:</h2>
+        <p>
+          მოსწავლემ თავად შეძლოს დამოუკიდებლად მუშაობა და ჩვენს ფუნქციას შესრულებულად მხოლოდ
+          მაშინ ვთვლით, თუ მომავალ სასწავლო წელს იგი რეპეტიტორის გარეშე იმუშავებს.
+        </p>
+      </div>
+
+      <div class="cta-box">
+        <a href={`${baseUrl}/registration`} class="register-btn">
+          ონლაინ რეგისტრაცია
+        </a>
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 
+<style>
+  .page-section {
+    max-width: 880px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
 
- 
+  .content-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #f5a623;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #fff4e0;
+    color: #c97a00;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+  }
+
+  h1 {
+    margin: 0 0 1.25rem 0;
+    color: #222;
+    font-size: 2rem;
+  }
+
+  .audience-banner {
+    background: #fff4e0;
+    color: #9e5e00;
+    font-weight: 700;
+    font-size: 1.08rem;
+    padding: 0.95rem 1.35rem;
+    border-radius: 8px;
+    border-left: 4px solid #f5a623;
+    margin-bottom: 1.5rem;
+  }
+
+  .features-list {
+    list-style: none;
+    margin: 0 0 1.75rem 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .features-list li {
+    background: #fffaf2;
+    border: 1px solid #f7e2be;
+    border-left: 4px solid #f5a623;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    color: #222;
+    font-weight: 600;
+    font-size: 1rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    line-height: 1.55;
+  }
+
+  .icon {
+    font-size: 1.15rem;
+    flex-shrink: 0;
+    margin-top: 0.05rem;
+  }
+
+  .goal-box {
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-left: 4px solid #f5a623;
+    border-radius: 8px;
+    padding: 1.4rem 1.5rem;
+  }
+
+  .goal-box h2 {
+    margin: 0 0 0.5rem 0;
+    color: #222;
+    font-size: 1.2rem;
+  }
+
+  .goal-box p {
+    margin: 0;
+    color: #333;
+    line-height: 1.7;
+    font-size: 1.02rem;
+  }
+
+  .cta-box {
+    margin-top: 2.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+  }
+
+  .register-btn {
+    display: inline-block;
+    background: #f5a623;
+    color: #ffffff;
+    padding: 0.85rem 2.1rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    transition: background 0.25s;
+  }
+
+  .register-btn:hover {
+    background: #e09216;
+  }
+
+  @media (max-width: 650px) {
+    .content-card {
+      padding: 1.5rem;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+    }
+  }
+</style>
