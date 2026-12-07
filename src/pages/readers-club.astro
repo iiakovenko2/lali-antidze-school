@@ -1,32 +1,249 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<BaseLayout title="მკითხველთა კლუბი">
-  <main class="content-wrapper">
-    მკითხველთა კლუბი<P>
-„მკითხველთა კლუბის“ მიზანია, მოსწავლეს შეუყვარდეს კითხვის პროცესი და გააცნობიეროს კითხვის მნიშვნელობა თანამედროვე ადამიანისთვის.
-მეცადინეობის პროცესი მოიცავს შემდეგ ბლოკებს:<P>
-•	✅ კითხვის ტემპის გაზრდა<P>
-•	✅ ტექსტის ჯგუფური ანალიზი<P>
-•	✅ ტექსტის ინდივიდუალური ანალიზი<P>
-•	✅ ტექსტის ინტერპრეტაცია<P>
-•	✅ ინფორმაციის ადეკვატურად აღქმა<P>
-•	✅ ინტერტექსტუალური კავშირების დამყარება<P>
-•	✅ წერითი უნარების განვითარება<P>
-•	✅ პრეზენტაციის უნარების განვითარება<P>
-•	✅ ინდივიდუალური ხედვების ჩამოყალიბება<P>
-•	✅ მჭევრმეტყველების განვითარება<P>
-•	✅ ტექსტის შემოქმედებითი თარგმნა<P>
-•	✅ თავად გახდეს შემოქმედი!<P>
-🗓<P>
-მეცადინეობები ტარდება კვირაში ერთხელ.<P>
-გაკვეთილის ხანგრძლივობაა 2 საათი.<P>
-კითხვის ტემპის გაუმჯობესება<P>
-პროგრამა განკუთვნილია მათთვის, ვისაც სურს კითხვის ტემპის გაზრდა.<P>
-პროგრამა ასევე ეხმარება დისლექსიის მქონე მოსწავლეებს.<P>
-პროგრამა გულისხმობს მასტერკლასებს და ავტოტრენინგებს კითხვის ტემპის გაუმჯობესების მიზნით, მოიცავს სავარჯიშოების 12 დონეს და ინდივიდუალურ შესაძლებლობებზე მორგებულ ტექსტებს.<P>
+<BaseLayout title="მკითხველთა კლუბი | ლალი ანთიძის საკვირაო სკოლა">
+  <section class="page-section">
+    <div class="content-card">
+      <span class="badge">პროგრამები</span>
+      <h1>მკითხველთა კლუბი</h1>
 
-  </main>
+      <p class="lead">
+        „მკითხველთა კლუბის“ მიზანია, მოსწავლეს შეუყვარდეს კითხვის პროცესი და გააცნობიეროს
+        კითხვის მნიშვნელობა თანამედროვე ადამიანისთვის. მეცადინეობის პროცესი მოიცავს შემდეგ
+        ბლოკებს:
+      </p>
+
+      <ul class="skills-grid">
+        <li>
+          <span class="icon">✅</span>
+          <span>კითხვის ტემპის გაზრდა</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>ტექსტის ჯგუფური ანალიზი</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>ტექსტის ინდივიდუალური ანალიზი</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>ტექსტის ინტერპრეტაცია</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>ინფორმაციის ადეკვატურად აღქმა</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>ინტერტექსტუალური კავშირების დამყარება</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>წერითი უნარების განვითარება</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>პრეზენტაციის უნარების განვითარება</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>ინდივიდუალური ხედვების ჩამოყალიბება</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>მჭევრმეტყველების განვითარება</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>ტექსტის შემოქმედებითი თარგმნა</span>
+        </li>
+        <li>
+          <span class="icon">✅</span>
+          <span>თავად გახდეს შემოქმედი!</span>
+        </li>
+      </ul>
+
+      <div class="schedule-box">
+        <span class="schedule-icon">🗓</span>
+        <div>
+          <p>მეცადინეობები ტარდება კვირაში ერთხელ.</p>
+          <p>გაკვეთილის ხანგრძლივობაა 2 საათი.</p>
+        </div>
+      </div>
+
+      <div class="subprogram-box">
+        <h2>კითხვის ტემპის გაუმჯობესება</h2>
+        <p>პროგრამა განკუთვნილია მათთვის, ვისაც სურს კითხვის ტემპის გაზრდა.</p>
+        <p>პროგრამა ასევე ეხმარება დისლექსიის მქონე მოსწავლეებს.</p>
+        <p>
+          პროგრამა გულისხმობს მასტერკლასებს და ავტოტრენინგებს კითხვის ტემპის გაუმჯობესების
+          მიზნით, მოიცავს სავარჯიშოების 12 დონეს და ინდივიდუალურ შესაძლებლობებზე მორგებულ
+          ტექსტებს.
+        </p>
+      </div>
+
+      <div class="cta-box">
+        <a href={`${baseUrl}/registration`} class="register-btn">
+          ონლაინ რეგისტრაცია
+        </a>
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 
+<style>
+  .page-section {
+    max-width: 880px;
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+
+  .content-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #f5a623;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #fff4e0;
+    color: #c97a00;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+  }
+
+  h1 {
+    margin: 0 0 1.25rem 0;
+    color: #222;
+    font-size: 2rem;
+  }
+
+  .lead {
+    font-size: 1.06rem;
+    line-height: 1.7;
+    color: #333;
+    margin: 0 0 1.75rem 0;
+  }
+
+  .skills-grid {
+    list-style: none;
+    margin: 0 0 1.75rem 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.85rem;
+  }
+
+  .skills-grid li {
+    background: #fffaf2;
+    border: 1px solid #f7e2be;
+    border-left: 4px solid #f5a623;
+    border-radius: 8px;
+    padding: 0.9rem 1.15rem;
+    color: #222;
+    font-weight: 600;
+    font-size: 0.98rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    line-height: 1.45;
+  }
+
+  .icon {
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+
+  .schedule-box {
+    background: #fff4e0;
+    border: 1px solid #f5d8a3;
+    border-left: 4px solid #f5a623;
+    border-radius: 8px;
+    padding: 1.15rem 1.4rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .schedule-icon {
+    font-size: 1.65rem;
+    flex-shrink: 0;
+  }
+
+  .schedule-box p {
+    margin: 0.2rem 0;
+    color: #7a4900;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .subprogram-box {
+    background: #fafafa;
+    border: 1px solid #eeeeee;
+    border-left: 4px solid #f5a623;
+    border-radius: 8px;
+    padding: 1.4rem 1.5rem;
+  }
+
+  .subprogram-box h2 {
+    margin: 0 0 0.75rem 0;
+    color: #222;
+    font-size: 1.25rem;
+  }
+
+  .subprogram-box p {
+    margin: 0 0 0.65rem 0;
+    color: #333;
+    line-height: 1.65;
+  }
+
+  .subprogram-box p:last-child {
+    margin-bottom: 0;
+  }
+
+  .cta-box {
+    margin-top: 2.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+  }
+
+  .register-btn {
+    display: inline-block;
+    background: #f5a623;
+    color: #ffffff;
+    padding: 0.85rem 2.1rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    transition: background 0.25s;
+  }
+
+  .register-btn:hover {
+    background: #e09216;
+  }
+
+  @media (max-width: 650px) {
+    .content-card {
+      padding: 1.5rem;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+    }
+
+    .skills-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
